@@ -53,3 +53,10 @@ rect = Rectangle(5, 3)
 circle = Circle(4)
 
 print("Area of Rectangle:", rect.calculate_area())
+print("Area of Circle:", circle.calculate_area())
+```
+## Output
+<img width="858" height="181" alt="image" src="https://github.com/user-attachments/assets/39621da1-6d90-4fff-8d67-f245f3f6676d" />
+
+## Result
+Thus, the program has been executed successfully.
